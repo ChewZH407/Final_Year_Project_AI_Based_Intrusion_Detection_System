@@ -1,0 +1,638 @@
+[2026-05-31 15:44:20] [DATABASE] [SUCCESS] - Extended SQLite schema initialized successfully.
+[2026-05-31 15:44:20] [SYSTEM] [INFO] - Loading CNN-LSTM weights into memory...
+[2026-05-31 15:45:40] [DATABASE] [SUCCESS] - Configuration audit logged.
+[2026-05-31 15:45:40] [NETWORK] [INFO] - Starting promiscuous capture on interface: Wi-Fi
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.84
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.84
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.84
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.81
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.81
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.80
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.80
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.80
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.79
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.79
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.79
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.79
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.78
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.78
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.78
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.78
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.77
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.77
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.76
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.75
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.73
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.72
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.72
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.71
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.70
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.69
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.68
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.68
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.67
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.66
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.66
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.65
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.64
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.64
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.63
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.63
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.63
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.63
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.63
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.63
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.63
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.63
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.62
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.61
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.61
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.60
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.59
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.58
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.58
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.57
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.56
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.55
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.54
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.54
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.53
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.53
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.52
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.51
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.50
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.51
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.51
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.50
+[2026-05-31 15:50:16] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:16] [DATABASE] [SUCCESS] - Threat record committed.
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.50
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.50
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.50
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.50
+[2026-05-31 15:50:16] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:16] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:16] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:16] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:16] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:16] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:16] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:16] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:16] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:16] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:17] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:17] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:18] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:18] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:19] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:19] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:19] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:19] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:19] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:19] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:19] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:19] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:19] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:19] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:19] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:20] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:20] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:20] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:20] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:20] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:20] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:20] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:20] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:20] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:20] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:20] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:21] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:21] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:21] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:21] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:21] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:21] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:21] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:21] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:21] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:21] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:21] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:21] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:21] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:21] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:21] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:21] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:21] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:21] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:22] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:22] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:22] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:22] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:22] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:22] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:22] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:22] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:22] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:22] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:22] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:22] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:22] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:22] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:22] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:22] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:22] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:22] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:23] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:23] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:23] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:23] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:23] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:23] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:23] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:23] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:23] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:23] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:23] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:23] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:23] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:23] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:23] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:23] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:23] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:23] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:23] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:23] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:24] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:24] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:25] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:25] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:27] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:27] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:27] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: DoS Flood (SYN).
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:27] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:27] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:27] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:27] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:27] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:27] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:27] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:27] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:28] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:28] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: DoS Flood (SYN).
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: DoS Flood (SYN).
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:29] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:29] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:30] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:30] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:30] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:30] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:30] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:30] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:30] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:30] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:30] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:30] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:30] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:31] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:31] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:31] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:31] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:31] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:31] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:31] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:31] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:31] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:31] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:31] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: DoS Flood (SYN).
+[2026-05-31 15:50:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:33] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:33] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:34] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:34] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:35] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:35] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:36] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:36] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:37] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:37] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:37] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:37] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:37] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:37] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:37] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-05-31 15:50:37] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:37] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:37] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:37] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:38] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:38] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:38] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:38] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:38] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:38] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:38] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:38] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:38] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:38] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:38] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:39] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:39] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:39] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:39] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:39] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:39] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:39] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:39] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:39] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:39] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:39] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:39] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:39] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:39] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:39] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-05-31 15:50:39] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:39] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:39] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:39] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:39] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:40] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:40] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:40] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:40] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:40] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:40] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:40] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:40] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:40] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:40] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-05-31 15:50:40] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-05-31 15:50:40] [DATABASE] [SUCCESS] - Threat record committed.
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.50
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.50
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.51
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.52
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.53
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.53
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.54
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.55
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.56
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.57
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.58
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.59
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.60
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.60
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.61
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.64
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.65
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.65
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.65
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.66
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.66
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.66
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.66
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.66
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.66
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.66
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.67
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.67
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.68
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.68
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.70
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.70
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.71
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.71
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.71
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.71
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.72
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.73
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.73
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.75
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.76
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.77
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.78
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.78
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.79
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.80
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.80
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.80
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.81
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.81
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.81
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.81
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.81
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.82
+[SYSTEM] [INFO] AI Classification Threshold updated to 0.82
+

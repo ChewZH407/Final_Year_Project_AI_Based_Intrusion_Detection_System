@@ -1,0 +1,1 @@
+id,timestamp,src_ip,dest_ip,protocol,packet_length,anomaly_score,assigned_label

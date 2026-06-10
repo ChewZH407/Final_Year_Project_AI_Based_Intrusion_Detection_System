@@ -1,0 +1,27 @@
+[2026-06-09 01:39:50] [DATABASE] [SUCCESS] - Extended SQLite schema initialized successfully.
+[2026-06-09 01:39:50] [SYSTEM] [INFO] - Loading CNN-LSTM weights into memory...
+[2026-06-09 01:39:50] [SYSTEM] [INFO] - SENTINEL OS v2.0 INITIALIZED...
+[2026-06-09 01:41:13] [DATABASE] [SUCCESS] - Configuration audit logged.
+[2026-06-09 01:41:13] [NETWORK] [INFO] - Starting promiscuous capture on interface: Wi-Fi
+[2026-06-09 01:42:26] [SYSTEM] [INFO] - AI Classification Threshold manually entered as 0.40
+[2026-06-09 01:42:26] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: DoS Flood (SYN).
+[2026-06-09 01:42:26] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-06-09 01:42:32] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-06-09 01:42:32] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-06-09 01:42:48] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-06-09 01:42:48] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-06-09 01:42:54] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Brute Force / Data Exfiltration.
+[2026-06-09 01:42:54] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-06-09 01:43:03] [FIREWALL] [WARNING] - Executing OS-Level block for IP: 162.159.133.234...
+[2026-06-09 01:43:03] [FIREWALL] [SUCCESS] - 162.159.133.234 has been permanently blocked at the OS level.
+[2026-06-09 01:43:03] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-06-09 01:43:03] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-06-09 01:43:06] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-06-09 01:43:06] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-06-09 01:43:08] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: UDP Amplification Attack.
+[2026-06-09 01:43:08] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-06-09 01:43:12] [INFERENCE] [WARNING] - Anomaly detected. Score: 0.50. Class: Generic Anomalous Sequence.
+[2026-06-09 01:43:12] [DATABASE] [SUCCESS] - Threat record committed.
+[2026-06-09 01:43:25] [SYSTEM] [INFO] - AI Classification Threshold dynamically updated to 0.61
+[2026-06-09 01:44:31] [SYSTEM] [SUCCESS] - Forensic CSV exported successfully to C:/Users/Chew/OneDrive/Desktop/IDS/training_data.csv
+
